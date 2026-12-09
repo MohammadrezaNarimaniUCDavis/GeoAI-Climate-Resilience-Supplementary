@@ -1,0 +1,227 @@
+study_key,link_type,name,name_normalized,role
+P1545,named_event,Creek Fire 2020,creek fire 2020,stated_in_coding_named_events
+P0888,named_event,L'Aquila (Italy) April 2009,l'aquila (italy) april 2009,stated_in_coding_named_events
+P0888,named_event,Port-au-Prince (Haiti) January 2010,port-au-prince (haiti) january 2010,stated_in_coding_named_events
+P0888,named_event,Christchurch (New Zealand) April 2011,christchurch (new zealand) april 2011,stated_in_coding_named_events
+P0888,named_event,St Felice / Mirandola (Italy) May 2012,st felice / mirandola (italy) may 2012,stated_in_coding_named_events
+P0888,named_event,Kathmandu (Nepal) April 2015,kathmandu (nepal) april 2015,stated_in_coding_named_events
+P0888,named_event,Portoviejo (Ecuador) April 2016,portoviejo (ecuador) april 2016,stated_in_coding_named_events
+P0888,named_event,Taiwan February 2016,taiwan february 2016,stated_in_coding_named_events
+P0888,named_event,Amatrice / Pescara del Tronto (Italy) August 2016,amatrice / pescara del tronto (italy) august 2016,stated_in_coding_named_events
+P0888,named_event,Sukabumi (Indonesia) January 2018,sukabumi (indonesia) january 2018,stated_in_coding_named_events
+P1104,named_event,Woolsey wildfire (California),woolsey wildfire (california),stated_in_coding_named_events
+P1104,named_event,Nepal monsoon floods,nepal monsoon floods,stated_in_coding_named_events
+P1104,named_event,Santa Rosa wildfire (California),santa rosa wildfire (california),stated_in_coding_named_events
+P1104,named_event,Texas hurricanes,texas hurricanes,stated_in_coding_named_events
+P1104,named_event,Sulawesi tsunami,sulawesi tsunami,stated_in_coding_named_events
+P1104,named_event,2023 Türkiye earthquake,2023 türkiye earthquake,stated_in_coding_named_events
+P1401,named_event,Hurricane Ida 2021 (Louisiana),hurricane ida 2021 (louisiana),stated_in_coding_named_events
+P1401,named_event,Hurricane Matthew (xBD),hurricane matthew (xbd),stated_in_coding_named_events
+P1292,named_event,2018 European summer drought (Germany/Saxony),2018 european summer drought (germany/saxony),stated_in_coding_named_events
+P1402,named_event,2017 Northern Plains Flash Drought,2017 northern plains flash drought,stated_in_coding_named_events
+P1402,named_event,2007 southeastern CONUS drought,2007 southeastern conus drought,stated_in_coding_named_events
+P1402,named_event,2012 Central Plains drought,2012 central plains drought,stated_in_coding_named_events
+P1402,named_event,2014 California drought,2014 california drought,stated_in_coding_named_events
+P1452,named_event,"2016-2017 Kenyan drought (Wajir, Turkana, Marsabit)","2016-2017 kenyan drought (wajir, turkana, marsabit)",stated_in_coding_named_events
+P2855,named_event,extreme summer 2018 in northern Germany,extreme summer 2018 in northern germany,stated_in_coding_named_events
+P5371,named_event,August 2019 Eastern China flash drought,august 2019 eastern china flash drought,stated_in_coding_named_events
+P5371,named_event,2019 Australia flash drought,2019 australia flash drought,stated_in_coding_named_events
+P5371,named_event,2019 Southeast United States flash drought,2019 southeast united states flash drought,stated_in_coding_named_events
+P0037,named_event,China flood June 2016 (monsoon),china flood june 2016 (monsoon),stated_in_coding_named_events
+P0037,named_event,Peru flood March 2017 (El Nino),peru flood march 2017 (el nino),stated_in_coding_named_events
+P0037,named_event,Sen1Floods11 test set events,sen1floods11 test set events,stated_in_coding_named_events
+P0960,named_event,"Houston, US 30 Aug 2017","houston, us 30 aug 2017",stated_in_coding_named_events
+P0960,named_event,"Lumberton, US 11 Oct 2016","lumberton, us 11 oct 2016",stated_in_coding_named_events
+P0960,named_event,"Sainte-Marthe-sur-le-Lac, Canada 02 May 2019","sainte-marthe-sur-le-lac, canada 02 may 2019",stated_in_coding_named_events
+P0960,named_event,"Beledweyne, Somalia 08 May 2018","beledweyne, somalia 08 may 2018",stated_in_coding_named_events
+P0960,named_event,"Beira, Mozambique 20 Mar 2019","beira, mozambique 20 mar 2019",stated_in_coding_named_events
+P0960,named_event,"Beledweyne, Somalia 14 Nov 2023","beledweyne, somalia 14 nov 2023",stated_in_coding_named_events
+P0960,named_event,"Jubba, Somalia 01 Dec 2023","jubba, somalia 01 dec 2023",stated_in_coding_named_events
+P0960,named_event,"Lokoja, Niger 13 Oct 2022","lokoja, niger 13 oct 2022",stated_in_coding_named_events
+P0960,named_event,"Iwaki/Koriyama, Japan 12 Oct 2019","iwaki/koriyama, japan 12 oct 2019",stated_in_coding_named_events
+P0960,named_event,"Weihui, China 27 Jul 2021","weihui, china 27 jul 2021",stated_in_coding_named_events
+P0960,named_event,"Aqqala, Iran 29 Mar 2021","aqqala, iran 29 mar 2021",stated_in_coding_named_events
+P0960,named_event,"Zhuozhou, China 05 Aug 2023","zhuozhou, china 05 aug 2023",stated_in_coding_named_events
+P0960,named_event,"Langfang, China 05 Aug 2023","langfang, china 05 aug 2023",stated_in_coding_named_events
+P0960,named_event,"Coraki, Australia 2 Mar 2022","coraki, australia 2 mar 2022",stated_in_coding_named_events
+P0960,named_event,"Sydney, Australia 24 Mar 2021","sydney, australia 24 mar 2021",stated_in_coding_named_events
+P0960,named_event,"Port Macquarie, Australia 19 Mar 2021","port macquarie, australia 19 mar 2021",stated_in_coding_named_events
+P0960,named_event,"NovaKakhovka, Ukraine 09 Jun 2023","novakakhovka, ukraine 09 jun 2023",stated_in_coding_named_events
+P1645,named_event,"Hurricane Harvey flooding, Houston, 2017","hurricane harvey flooding, houston, 2017",stated_in_coding_named_events
+P1645,named_event,"Typhoon Hagibis flooding, Iwaki and Koriyama, 2019","typhoon hagibis flooding, iwaki and koriyama, 2019",stated_in_coding_named_events
+P1645,named_event,"Beledweyne (Webi Shebelle) floods 2018, 2019, 2020","beledweyne (webi shebelle) floods 2018, 2019, 2020",stated_in_coding_named_events
+P1645,named_event,"Cyclone Ida(i) flooding, Beira, March 2019","cyclone ida(i) flooding, beira, march 2019",stated_in_coding_named_events
+P1652,named_event,2022 Pakistan floods,2022 pakistan floods,stated_in_coding_named_events
+P1652,named_event,2022 eastern Australia floods (Feb-Apr 2022),2022 eastern australia floods (feb-apr 2022),stated_in_coding_named_events
+P1652,named_event,"EMSR342 (Normanton, Australia; test set)","emsr342 (normanton, australia; test set)",stated_in_coding_named_events
+P2187,named_event,2019 Ontario-Quebec (Ottawa River) flood,2019 ontario-quebec (ottawa river) flood,stated_in_coding_named_events
+P2187,named_event,"2021 British Columbia (Pacific Northwest) flood, Abbotsford","2021 british columbia (pacific northwest) flood, abbotsford",stated_in_coding_named_events
+P2187,named_event,"July 2021 Germany flood, Leverkusen","july 2021 germany flood, leverkusen",stated_in_coding_named_events
+P2530,named_event,"Cyclone Shaheen flooding, Iran, 2020","cyclone shaheen flooding, iran, 2020",stated_in_coding_named_events
+P2530,named_event,"Nebraska/Omaha flood, March 2019","nebraska/omaha flood, march 2019",stated_in_coding_named_events
+P2530,named_event,"Attapeu (Laos) dam break, 2018","attapeu (laos) dam break, 2018",stated_in_coding_named_events
+P2530,named_event,2021 Germany floods (Duisburg),2021 germany floods (duisburg),stated_in_coding_named_events
+P2530,named_event,"2022 Pakistan floods (Shahdadkot, Qambar)","2022 pakistan floods (shahdadkot, qambar)",stated_in_coding_named_events
+P5504,named_event,2021 Pacific Northwest heatwave,2021 pacific northwest heatwave,stated_in_coding_named_events
+P5504,named_event,2023 South Asian humid heatwave,2023 south asian humid heatwave,stated_in_coding_named_events
+P5504,named_event,2021 North American winter storm,2021 north american winter storm,stated_in_coding_named_events
+P0083,named_event,"Evros wildfire, Greece (Aug. 2023)","evros wildfire, greece (aug. 2023)",stated_in_coding_named_events
+P0275,named_event,Slater fire,slater fire,stated_in_coding_named_events
+P0275,named_event,Hopkins fire,hopkins fire,stated_in_coding_named_events
+P0275,named_event,CALDWELL fire,caldwell fire,stated_in_coding_named_events
+P0275,named_event,Windy fire,windy fire,stated_in_coding_named_events
+P0275,named_event,Castle fire,castle fire,stated_in_coding_named_events
+P0275,named_event,McCash fire,mccash fire,stated_in_coding_named_events
+P0275,named_event,Bobcat fire,bobcat fire,stated_in_coding_named_events
+P0730,named_event,2019 Black Summer Bushfire (Australia),2019 black summer bushfire (australia),stated_in_coding_named_events
+P1629,named_event,2021 extreme wildfire season in Greece,2021 extreme wildfire season in greece,stated_in_coding_named_events
+P2005,named_event,2017 Elephant Hill Fire,2017 elephant hill fire,stated_in_coding_named_events
+P2005,named_event,2018 Camp Fire,2018 camp fire,stated_in_coding_named_events
+P2005,named_event,2019 Chuckegg Creek Fire,2019 chuckegg creek fire,stated_in_coding_named_events
+P2736,named_event,Detwiler fire 2017,detwiler fire 2017,stated_in_coding_named_events
+P1782,named_event,2021 Melamchi disaster,2021 melamchi disaster,stated_in_coding_named_events
+P1782,named_event,Gorkha earthquake 2015,gorkha earthquake 2015,stated_in_coding_named_events
+P0166,named_event,Joplin tornado,joplin tornado,stated_in_coding_named_events
+P0166,named_event,Nepal flooding,nepal flooding,stated_in_coding_named_events
+P0166,named_event,Tuscaloosa tornado,tuscaloosa tornado,stated_in_coding_named_events
+P0166,named_event,Moore tornado,moore tornado,stated_in_coding_named_events
+P0166,named_event,Hurricane Michael,hurricane michael,stated_in_coding_named_events
+P0166,named_event,Hurricane Matthew,hurricane matthew,stated_in_coding_named_events
+P0166,named_event,Midwest flooding,midwest flooding,stated_in_coding_named_events
+P0188,named_event,Marshall Fire 2021,marshall fire 2021,stated_in_coding_named_events
+P0188,named_event,Hurricane Michael 2018,hurricane michael 2018,stated_in_coding_named_events
+P0194,named_event,Palu tsunami,palu tsunami,stated_in_coding_named_events
+P0194,named_event,Nepal,nepal,stated_in_coding_named_events
+P0194,named_event,Guatemala volcano,guatemala volcano,stated_in_coding_named_events
+P0194,named_event,Sunda,sunda,stated_in_coding_named_events
+P0194,named_event,Santa Rosa wildfire,santa rosa wildfire,stated_in_coding_named_events
+P0279,named_event,Santa-Rosa wildfire,santa-rosa wildfire,stated_in_coding_named_events
+P0279,named_event,Socal fire,socal fire,stated_in_coding_named_events
+P0279,named_event,Palu tsunami,palu tsunami,stated_in_coding_named_events
+P0279,named_event,L’Aquila earthquake,l’aquila earthquake,stated_in_coding_named_events
+P0279,named_event,Pescara del Tronto,pescara del tronto,stated_in_coding_named_events
+P0279,named_event,Mirabello,mirabello,stated_in_coding_named_events
+P0309,named_event,Hurricane Harvey,hurricane harvey,stated_in_coding_named_events
+P0309,named_event,Santa Rosa wildfire,santa rosa wildfire,stated_in_coding_named_events
+P0309,named_event,Joplin tornado,joplin tornado,stated_in_coding_named_events
+P0309,named_event,Moore tornado,moore tornado,stated_in_coding_named_events
+P0309,named_event,Palu tsunami,palu tsunami,stated_in_coding_named_events
+P0309,named_event,Portugal wildfire,portugal wildfire,stated_in_coding_named_events
+P0309,named_event,Socal wildfire,socal wildfire,stated_in_coding_named_events
+P0309,named_event,Nepal flooding,nepal flooding,stated_in_coding_named_events
+P1621,named_event,Joplin Tornado,joplin tornado,stated_in_coding_named_events
+P2773,named_event,Hurricane Matthew,hurricane matthew,stated_in_coding_named_events
+P2773,named_event,Woolsey Fire,woolsey fire,stated_in_coding_named_events
+P2773,named_event,Midwest USA flood,midwest usa flood,stated_in_coding_named_events
+P2773,named_event,Mexico earthquake,mexico earthquake,stated_in_coding_named_events
+P2773,named_event,Guatemala volcanic eruption,guatemala volcanic eruption,stated_in_coding_named_events
+P1117,named_event,Horn of Africa drought 2011,horn of africa drought 2011,stated_in_coding_named_events
+P1117,named_event,Horn of Africa drought 2017,horn of africa drought 2017,stated_in_coding_named_events
+P1117,named_event,Horn of Africa drought 2022,horn of africa drought 2022,stated_in_coding_named_events
+P0154,named_event,Sen1Floods11 Bolivia hold-out flood,sen1floods11 bolivia hold-out flood,stated_in_coding_named_events
+P0686,named_event,Bolivia 2018 flood,bolivia 2018 flood,stated_in_coding_named_events
+P0686,named_event,Ghana 2018 flood,ghana 2018 flood,stated_in_coding_named_events
+P1554,named_event,Sagaing Myanmar flood 18 July 2019,sagaing myanmar flood 18 july 2019,stated_in_coding_named_events
+P1554,named_event,Bangladesh 12 August 2017,bangladesh 12 august 2017,stated_in_coding_named_events
+P1977,named_event,California 2023 atmospheric rivers,california 2023 atmospheric rivers,stated_in_coding_named_events
+P2089,named_event,Kerala flood 2018,kerala flood 2018,stated_in_coding_named_events
+P0025,named_event,2021 Cougar Peak Fire,2021 cougar peak fire,stated_in_coding_named_events
+P0025,named_event,2021 Black Butte Fire,2021 black butte fire,stated_in_coding_named_events
+P0025,named_event,2024 Pioneer Fire,2024 pioneer fire,stated_in_coding_named_events
+P0025,named_event,2021 Lick Creek Fire,2021 lick creek fire,stated_in_coding_named_events
+P0025,named_event,2025 Gifford Fire,2025 gifford fire,stated_in_coding_named_events
+P0025,named_event,2025 Sunset Fire,2025 sunset fire,stated_in_coding_named_events
+P0025,named_event,2025 Emigrant Fire,2025 emigrant fire,stated_in_coding_named_events
+P0025,named_event,2025 Bear Gulch Fire,2025 bear gulch fire,stated_in_coding_named_events
+P1313,named_event,As Neves 2017,as neves 2017,stated_in_coding_named_events
+P1313,named_event,Siador 2017,siador 2017,stated_in_coding_named_events
+P1313,named_event,Pazos de Borben 2017,pazos de borben 2017,stated_in_coding_named_events
+P1313,named_event,Rio Caldo 2020,rio caldo 2020,stated_in_coding_named_events
+P1313,named_event,Vilarino de Conso 2020,vilarino de conso 2020,stated_in_coding_named_events
+P1313,named_event,Boiro 2022,boiro 2022,stated_in_coding_named_events
+P1313,named_event,Oimbra 2022,oimbra 2022,stated_in_coding_named_events
+P1313,named_event,Folgoso do Courel 2022,folgoso do courel 2022,stated_in_coding_named_events
+P1733,named_event,Dollar Ridge Fire 2018,dollar ridge fire 2018,stated_in_coding_named_events
+P1733,named_event,East Fork Fire 2020,east fork fire 2020,stated_in_coding_named_events
+P0381,named_event,2021 Germany floods,2021 germany floods,stated_in_coding_named_events
+P0381,named_event,2021 Ahr valley flood,2021 ahr valley flood,stated_in_coding_named_events
+P0127,named_event,2015 Canadian Prairie drought,2015 canadian prairie drought,stated_in_coding_named_events
+P1294,named_event,2013 Henan drought (Aug-Nov),2013 henan drought (aug-nov),stated_in_coding_named_events
+P1614,named_event,Yunnan drought winter 2009-early spring,yunnan drought winter 2009-early spring,stated_in_coding_named_events
+P2224,named_event,2008 South Korea drought,2008 south korea drought,stated_in_coding_named_events
+P2224,named_event,2012 South Korea drought,2012 south korea drought,stated_in_coding_named_events
+P2224,named_event,2014 South Korea drought,2014 south korea drought,stated_in_coding_named_events
+P2224,named_event,2015 South Korea drought,2015 south korea drought,stated_in_coding_named_events
+P2224,named_event,2017 South Korea drought,2017 south korea drought,stated_in_coding_named_events
+P0018,named_event,Aude flood 15 October 2018,aude flood 15 october 2018,stated_in_coding_named_events
+P0018,named_event,Aude flood 11 May 2020,aude flood 11 may 2020,stated_in_coding_named_events
+P0018,named_event,Storm Alex Alpes-Maritimes 2020,storm alex alpes-maritimes 2020,stated_in_coding_named_events
+P0018,named_event,Durban floods April 2022,durban floods april 2022,stated_in_coding_named_events
+P0029,named_event,Pakistan floods 2022,pakistan floods 2022,stated_in_coding_named_events
+P0029,named_event,Assam floods 2020,assam floods 2020,stated_in_coding_named_events
+P0038,named_event,Tropical Storm Harvey 2017,tropical storm harvey 2017,stated_in_coding_named_events
+P0038,named_event,Quebec Rouge and Ottawa rivers flood 29 April 2019,quebec rouge and ottawa rivers flood 29 april 2019,stated_in_coding_named_events
+P0069,named_event,2019 Golestan flood,2019 golestan flood,stated_in_coding_named_events
+P0511,named_event,SEN1Floods11 Bolivia holdout,sen1floods11 bolivia holdout,stated_in_coding_named_events
+P0811,named_event,Tropical Cyclone Matmo 2019,tropical cyclone matmo 2019,stated_in_coding_named_events
+P0811,named_event,Tropical Cyclone AVA 2018,tropical cyclone ava 2018,stated_in_coding_named_events
+P0811,named_event,Hurricane Florence 2018,hurricane florence 2018,stated_in_coding_named_events
+P0825,named_event,Assam flood 2022,assam flood 2022,stated_in_coding_named_events
+P0825,named_event,Sindh flood 2022,sindh flood 2022,stated_in_coding_named_events
+P0825,named_event,Rio Grande do Sul flood 2023,rio grande do sul flood 2023,stated_in_coding_named_events
+P0825,named_event,Michigan dam failure 2020,michigan dam failure 2020,stated_in_coding_named_events
+P1347,named_event,Sen1Floods11 Bolivia holdout,sen1floods11 bolivia holdout,stated_in_coding_named_events
+P1358,named_event,Hurricane Harvey 2017,hurricane harvey 2017,stated_in_coding_named_events
+P1435,named_event,2020 Poyang Lake summer flood,2020 poyang lake summer flood,stated_in_coding_named_events
+P1595,named_event,2024 Dongting Lake flood,2024 dongting lake flood,stated_in_coding_named_events
+P1595,named_event,July 2020 Poyang Lake flood,july 2020 poyang lake flood,stated_in_coding_named_events
+P1701,named_event,2019 Mekong Delta wet season,2019 mekong delta wet season,stated_in_coding_named_events
+P1701,named_event,2020 Mekong Delta wet season,2020 mekong delta wet season,stated_in_coding_named_events
+P1755,named_event,2020 Yangtze River flood,2020 yangtze river flood,stated_in_coding_named_events
+P0032,named_event,Castelo Branco EMSR448 fire,castelo branco emsr448 fire,stated_in_coding_named_events
+P0032,named_event,March 2022 Gangwon-Gyeongsangbuk fire,march 2022 gangwon-gyeongsangbuk fire,stated_in_coding_named_events
+P0382,named_event,2024 Park Fire,2024 park fire,stated_in_coding_named_events
+P0426,named_event,Sydney Fire 2019-2020 (Gospers Mountain / Green Wattle Creek),sydney fire 2019-2020 (gospers mountain / green wattle creek),stated_in_coding_named_events
+P0426,named_event,Chuckegg Creek Fire 2019,chuckegg creek fire 2019,stated_in_coding_named_events
+P0426,named_event,Mangum Fire 2020,mangum fire 2020,stated_in_coding_named_events
+P1014,named_event,2021 Turkey Mediterranean wildfires,2021 turkey mediterranean wildfires,stated_in_coding_named_events
+P1014,named_event,Manavgat-Antalya 2021,manavgat-antalya 2021,stated_in_coding_named_events
+P1287,named_event,Pantelleria 2016 EMSR169,pantelleria 2016 emsr169,stated_in_coding_named_events
+P1287,named_event,Saddleworth Moor 2018 EMSR291,saddleworth moor 2018 emsr291,stated_in_coding_named_events
+P1287,named_event,Torre de l Espanyol 2019 EMSR365,torre de l espanyol 2019 emsr365,stated_in_coding_named_events
+P1301,named_event,Algarve Castro Marim-Tavira 2021,algarve castro marim-tavira 2021,stated_in_coding_named_events
+P1301,named_event,Antalya 2021,antalya 2021,stated_in_coding_named_events
+P1301,named_event,Limassol 2021,limassol 2021,stated_in_coding_named_events
+P1301,named_event,Pateras Attica 2021,pateras attica 2021,stated_in_coding_named_events
+P1301,named_event,East Mani 2021,east mani 2021,stated_in_coding_named_events
+P1320,named_event,Creek Fire 2020,creek fire 2020,stated_in_coding_named_events
+P1320,named_event,Ljusdal Complex 2018,ljusdal complex 2018,stated_in_coding_named_events
+P1320,named_event,Currowan Fire 2019,currowan fire 2019,stated_in_coding_named_events
+P1320,named_event,Lytton Fire 2021,lytton fire 2021,stated_in_coding_named_events
+P1440,named_event,Elephant Hill 2017,elephant hill 2017,stated_in_coding_named_events
+P1440,named_event,Castelo Branco 2019,castelo branco 2019,stated_in_coding_named_events
+P1440,named_event,Corinthia fire,corinthia fire,stated_in_coding_named_events
+P1440,named_event,Fagelsjo-Lillasen,fagelsjo-lillasen,stated_in_coding_named_events
+P1440,named_event,Trangslet,trangslet,stated_in_coding_named_events
+P1519,named_event,River Complex Fire 2021,river complex fire 2021,stated_in_coding_named_events
+P1519,named_event,Rabbit Foot Fire 2018,rabbit foot fire 2018,stated_in_coding_named_events
+P1683,named_event,Carr Fire 2018,carr fire 2018,stated_in_coding_named_events
+P1683,named_event,Mendocino Complex 2018,mendocino complex 2018,stated_in_coding_named_events
+P1683,named_event,Bolivia-Chochis 2019,bolivia-chochis 2019,stated_in_coding_named_events
+P1683,named_event,Chuckegg Creek 2019,chuckegg creek 2019,stated_in_coding_named_events
+P1683,named_event,Thomas Fire 2017,thomas fire 2017,stated_in_coding_named_events
+P1683,named_event,Creek Fire 2020,creek fire 2020,stated_in_coding_named_events
+P1683,named_event,Fraser Island Fire 2020,fraser island fire 2020,stated_in_coding_named_events
+P1698,named_event,2015 Laura Queensland wildfire,2015 laura queensland wildfire,stated_in_coding_named_events
+P1717,named_event,Portugal October 2017 fires,portugal october 2017 fires,stated_in_coding_named_events
+P1717,named_event,Algarve August 2018 fire,algarve august 2018 fire,stated_in_coding_named_events
+P2515,named_event,Camp Fire 2018,camp fire 2018,stated_in_coding_named_events
+P2515,named_event,Creek Fire 2020,creek fire 2020,stated_in_coding_named_events
+P2515,named_event,Dixie Fire,dixie fire,stated_in_coding_named_events
+P2515,named_event,August Complex 2020,august complex 2020,stated_in_coding_named_events
+P2515,named_event,Caldor,caldor,stated_in_coding_named_events
+P2515,named_event,CZU Lightning Complex,czu lightning complex,stated_in_coding_named_events
+P2515,named_event,North Complex,north complex,stated_in_coding_named_events
+P2515,named_event,Dolan Fire,dolan fire,stated_in_coding_named_events
+P2515,named_event,El Dorado,el dorado,stated_in_coding_named_events
+P2739,named_event,2023 Maui wildfires,2023 maui wildfires,stated_in_coding_named_events

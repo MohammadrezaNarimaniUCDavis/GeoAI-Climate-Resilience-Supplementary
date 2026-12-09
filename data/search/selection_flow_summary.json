@@ -1,0 +1,61 @@
+{
+  "repository": "https://github.com/MohammadrezaNarimaniUCDavis/GeoAI-Climate-Resilience-Review",
+  "branch": "main",
+  "search_date": "2026-11-01",
+  "stages": [
+    {
+      "stage": "identification_raw_retrieval",
+      "n": 6803,
+      "note": "sum of retrieved records across 35 OpenAlex queries"
+    },
+    {
+      "stage": "unique_doi_or_title_key",
+      "n": 6092,
+      "excluded": 711,
+      "exclusion_reason": "exact DOI or title-key duplicates across queries"
+    },
+    {
+      "stage": "after_title_twin_removal",
+      "n": 5867,
+      "excluded": 225,
+      "exclusion_reason": "exact normalized-title twins (preprint/journal or duplicate titles)"
+    },
+    {
+      "stage": "automated_title_prescreen_pass_plus_X3_flag",
+      "n_pass": 4664,
+      "n_X3_flag_kept": 986,
+      "prescreen_counts": {
+        "pass": 4664,
+        "X3-no-abstract(flag)": 986,
+        "X2-out-of-scope": 211,
+        "X1-retracted": 6
+      },
+      "note": "X1 retracted and X2 out-of-scope titles excluded; X3 no-abstract flagged but kept"
+    },
+    {
+      "stage": "primary_candidates",
+      "n": 141,
+      "note": "hazard-role bucketing for evaluation-design audit; not an exhaustive census"
+    },
+    {
+      "stage": "verified_coded_records",
+      "n": 138,
+      "excluded_from_primary": 3,
+      "exclusion_reason": "three EGUsphere conference abstracts without retrievable full text for coding (P0022, P0355, P1339)"
+    },
+    {
+      "stage": "usable_application_records",
+      "n": 137,
+      "excluded_from_verified": 1,
+      "exclusion_reason": "P5368 coded fulltext_ok=false (narrative review, not empirical application)"
+    },
+    {
+      "stage": "contextual_corpus_separate",
+      "n": 37,
+      "note": "EO foundation models, weather/climate models, benchmarks; not added to 137 denominator"
+    }
+  ],
+  "title_twin_threshold": "exact match on normalized title (non-alphanumeric characters removed); not a fuzzy similarity threshold",
+  "retrieval_cap": "OpenAlex relevance-ranked top 200 per query under anonymous API budget",
+  "title": "Selection flow summary for the application audit"
+}

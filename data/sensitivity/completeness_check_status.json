@@ -1,0 +1,23 @@
+{
+  "check_date": "2026-12-08",
+  "original_search_date": "2026-11-01",
+  "queries_checked": [
+    "Q01",
+    "Q02",
+    "Q03",
+    "Q06",
+    "Q08",
+    "Q09",
+    "Q11",
+    "Q14",
+    "Q17",
+    "Q19",
+    "Q25",
+    "Q33",
+    "Q34"
+  ],
+  "n_queries_checked": 13,
+  "unique_additional_title_abstract_candidates": 1581,
+  "decision": "The fixed 137-study application audit is unchanged. Sensitivity candidates remain outside the audit denominators.",
+  "note": "The live OpenAlex index on the check date differs from the 1 November 2026 search snapshot. Candidates were screened at title/abstract level only."
+}

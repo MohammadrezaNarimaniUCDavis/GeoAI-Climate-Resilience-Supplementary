@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: If you use these materials, please cite the Frontiers article and this archive.
+title: "Supplementary materials for: Geospatial foundation models and deep learning for climate resilience"
+version: "1.0.0"
+date-released: "2026-12-08"
+authors:
+  - family-names: Farajpoor
+    given-names: Parastoo
+    affiliation: University of California, Davis
+  - family-names: Narimani
+    given-names: Mohammadreza
+    affiliation: University of California, Davis
+keywords:
+  - geospatial foundation models
+  - climate resilience
+  - deep learning
+  - uncertainty
+  - evidence audit
+  - OpenAlex
+license: CC-BY-4.0
+repository-code: "https://github.com/MohammadrezaNarimaniUCDavis/GeoAI-Climate-Resilience-Supplementary"
+doi: "10.5281/zenodo.24997170"
