@@ -1,4 +1,4 @@
-# GeoAI for Climate Resilience — Supplementary Archive
+﻿# GeoAI for Climate Resilience — Supplementary Archive
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24997169.svg)](https://doi.org/10.5281/zenodo.24997169)
 [![License: CC BY 4.0](https://img.shields.io/badge/Data%20License-CC%20BY%204.0-blue.svg)](LICENSE)
@@ -105,7 +105,7 @@ These scripts check that the deposited tables match the article denominators (13
 
 | Version | Date | Notes |
 |---|---|---|
-| **1.1.1** | 2026-12-13 | Public documentation cleanup; same evidence tables and figures |
+| **1.1.1** | 2026-12-13 | Public documentation cleanup; same evidence tables and figures ([record](https://doi.org/10.5281/zenodo.25167736)) |
 | 1.1.0 | 2026-12-13 | Figures 1–8 + S1 and unassigned-geography table ([record](https://doi.org/10.5281/zenodo.25167668)) |
 | 1.0.0 | 2026-12-09 | Initial public deposit ([record](https://doi.org/10.5281/zenodo.24997170)) |
 
