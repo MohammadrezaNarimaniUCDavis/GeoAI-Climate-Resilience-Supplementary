@@ -1,3 +1,5 @@
-doi: 10.5281/zenodo.24997170
-url: https://zenodo.org/records/24997170
-deposition_id: 24997170
+concept_doi: 10.5281/zenodo.24997169
+version_doi: 10.5281/zenodo.25167668
+url: https://zenodo.org/records/25167668
+deposition_id: 25167668
+previous_version_doi: 10.5281/zenodo.24997170
