@@ -1,6 +1,7 @@
 {
   "repository": "https://github.com/MohammadrezaNarimaniUCDavis/GeoAI-Climate-Resilience-Review",
   "branch": "main",
+  "commit_inspected": "d6d8917",
   "search_date": "2026-11-01",
   "stages": [
     {
@@ -56,6 +57,5 @@
     }
   ],
   "title_twin_threshold": "exact match on normalized title (non-alphanumeric characters removed); not a fuzzy similarity threshold",
-  "retrieval_cap": "OpenAlex relevance-ranked top 200 per query under anonymous API budget",
-  "title": "Selection flow summary for the application audit"
+  "retrieval_cap": "OpenAlex relevance-ranked top 200 per query under anonymous API budget"
 }

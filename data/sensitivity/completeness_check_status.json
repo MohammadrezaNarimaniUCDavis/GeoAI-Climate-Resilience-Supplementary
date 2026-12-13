@@ -17,7 +17,10 @@
     "Q34"
   ],
   "n_queries_checked": 13,
+  "total_additional_title_abstract_candidates": 1581,
+  "audit_decision": "Keep fixed 137-study application audit; sensitivity candidates are not added to denominators.",
+  "caveat": "Live OpenAlex index differs from the 1 Nov 2026 snapshot; candidates were screened at title/abstract level only.",
+  "total_additional_title_abstract_candidate_mentions_summed_over_queries": 1684,
   "unique_additional_title_abstract_candidates": 1581,
-  "decision": "The fixed 137-study application audit is unchanged. Sensitivity candidates remain outside the audit denominators.",
-  "note": "The live OpenAlex index on the check date differs from the 1 November 2026 search snapshot. Candidates were screened at title/abstract level only."
+  "interpretation": "Unique title/abstract automated candidates beyond rank 200 on the live index; not full-text coded; fixed 137 audit unchanged."
 }
