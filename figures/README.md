@@ -1,15 +1,10 @@
 # Figures
 
-Publication-ready figures for Frontiers in Climate manuscript **2071909** (revision package, archive v1.1.0).
+Publication figures accompanying the Frontiers in Climate review on geospatial foundation models and climate resilience.
 
-| File stem | Formats | Notes |
+| File stem | Formats | Description |
 |---|---|---|
-| `Figure_01` … `Figure_08` | `.tif` + `.png` | Main text figures |
+| `Figure_01` … `Figure_08` | `.tif` + `.png` | Main-text figures |
 | `Figure_S1` | `.tif` + `.png` | Supplementary selection flow |
 
-- Prefer **TIFF** for journal upload and archival reuse.
-- Prefer **PNG** for README previews and quick inspection.
-- Machine-readable counts for selected panels are in [`../data/figures/`](../data/figures/) and [`../data/geography/`](../data/geography/).
-- Captions are manuscript text, not duplicated here.
-
-Status detail: [`figure_status.csv`](figure_status.csv).
+Use **TIFF** for archival reuse and **PNG** for preview. Supporting numeric tables are in [`../data/figures/`](../data/figures/) and [`../data/geography/`](../data/geography/). Captions appear in the article.
